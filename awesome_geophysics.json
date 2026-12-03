@@ -320,6 +320,11 @@
             "name": "XTgeo",
             "description": "Python library with C backend to support manipulation of (oil industry) subsurface reservoir modelling.",
             "url": "https://xtgeo.readthedocs.io/en/latest"
+          },
+          {
+            "name": "USGS Earthquakes and Water Hazards MCP",
+            "description": "Remote MCP server for live USGS earthquake catalog queries, significant seismic events, and NWIS streamflow river gauges.",
+            "url": "https://github.com/theluckystrike/usgs-earthquakes-water-hazards-mcp"
           }
         ]
       },
