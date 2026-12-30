@@ -577,6 +577,11 @@
                 "name": "Theory-of-seismic-waves-II",
                 "description": "Course material for the lecture `Theory of seismic waves II` (SS 2019) at the Institute of Geosciences (Department of Geophysics), Christian-Albrechts-University Kiel",
                 "url": "https://github.com/daniel-koehn/Theory-of-seismic-waves-II"
+              },
+              {
+                "name": "Eat the Earth: Three Bites to the Core (See The Atlas)",
+                "description": "Free browser-based interactive 3D Earth interior model and depth-estimation game covering the crust, mantle, liquid outer core, and solid inner core across Earth's 6,371 km radius.",
+                "url": "https://seetheatlas.com/eat-the-earth/"
               }
             ]
           },
