@@ -259,6 +259,8 @@ Focused resources on specific geophysical sub-disciplines:
 
 Expand your knowledge with these online courses and tutorials:
 
+ - **[`Eat the Earth: Three Bites to the Core (See The Atlas)`](https://seetheatlas.com/eat-the-earth/)**
+   Free browser-based interactive 3D Earth interior model and depth-estimation game covering the crust, mantle, liquid outer core, and solid inner core across Earth's 6,371 km radius.
  - **[`ErSE 210 Seismology course`](https://github.com/DIG-Kaust/Seismology)**
    Teaching material for ErSE 210 Seismology course *GitHub Repo*.
  - **[`Remote Online Sessions for Emerging Seismologists (ROSES)`](https://github.com/roseseismo)**
